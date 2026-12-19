@@ -269,7 +269,7 @@ Through this project, I explored:
 
 **Watch the project working!**
 
-🔗 LinkedIn Demo: **[Add Your LinkedIn Post Link Here]**
+🔗 LinkedIn Demo: **https://lnkd.in/p/g8YRxepZ**
 
 ## 👨‍💻 Developer
 
