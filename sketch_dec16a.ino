@@ -4,11 +4,11 @@
 #include <WiFiClient.h>
 #include <ArduinoJson.h>
 
-const char* ssid = "Sofcon Noida";
-const char* password = "sipl_n2@";
+const char* ssid = "your wifi name";
+const char* password = "your wifi password";
 
 
-const char* serverUrl = "http://192.168.1.37:8000/temperature";
+const char* serverUrl = "http://your laptop ipv4 address/temperature";
 
 
 DHT11 dht11(D5);
