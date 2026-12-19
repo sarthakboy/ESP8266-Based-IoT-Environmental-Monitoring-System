@@ -243,27 +243,6 @@ To view collected readings:
 ```text
 http://localhost:8000/temperature
 ```
-
-## 📁 Suggested Project Structure
-
-```text
-ESP8266-Based-IoT-Environmental-Monitoring-System/
-│
-├── firmware/
-│   └── esp8266_firmware.ino
-│
-├── backend/
-│   ├── main.py
-│   └── excel_storage.py
-│
-├── data/
-│   └── temperature_data.xlsx
-│
-├── requirements.txt
-│
-└── README.md
-```
-
 ## 🎯 Learning Outcomes
 
 Through this project, I explored:
@@ -297,10 +276,6 @@ Through this project, I explored:
 **Sarthak Pandey**
 
 Embedded Systems | Firmware Development | IoT
-
-- GitHub: [Your GitHub Profile](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/)
-
 ---
 
 <p align="center">
